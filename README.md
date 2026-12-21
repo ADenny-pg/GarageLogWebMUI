@@ -6,11 +6,11 @@ A car maintenance tracker. Add your cars, log services, and set reminders by mil
 
 > The API runs on a free host that sleeps after 15 minutes of inactivity, so the first request can take 30 seconds or more. The app shows a "waking up the server" banner while it loads.
 
-![Dashboard](docs/dashboard.png)
+![Dashboard](docs/dashboard.jpg)
 
 | Cars | Service history | Reports |
 | --- | --- | --- |
-| ![Cars](docs/cars.png) | ![Service history](docs/history.png) | ![Reports](docs/reports.png) |
+| ![Cars](docs/cars.jpg) | ![Service history](docs/history.jpg) | ![Reports](docs/reports.jpg) |
 
 ## Features
 
